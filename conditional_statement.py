@@ -27,5 +27,30 @@ price = "higer" if Mangos > 100 else "afforable"
 print (price)
 
 
+# type opreator
+#type opreator and , or ,not so when we are using the and opreator we if the first condition is false it will not go for
+# the other codition to check and if we are comparing the two differet datatype it will give us the typeerror.
+name = "mali"
+surname = "mali"
+rollno = "52" # we have to compare the variable which have same datatype otherwise it will show us typeerror.
+if name == surname and   surname >= rollno:
+   print ("This is matching information ")
+else:
+   print ("this is not matching information")
 
 
+## for loop   in the for loop in is a membership opertor there 
+for number in range(0,31,3):     
+      print("this is the table of there", number)
+
+## for else loop 
+
+successful = 25
+for number in range (10):
+   print ("this is a number")
+   if successful >=28:
+      print ("this is not a number")
+      break
+else:
+    print("try all attempt but this is not a number")
+   
