@@ -26,3 +26,10 @@ print(pattern.replace("i","j"))
 
 print ("ganesh" in pattern)
 print("yesh " in pattern)
+#strip() is used to remove the white spaces in the string. rstrip() for remove form right side and lstrip for removing form left side.
+print(pattern.rstrip())
+
+
+number = 10 
+print(number < 8 )
+
