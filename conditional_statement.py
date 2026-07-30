@@ -53,4 +53,29 @@ for number in range (10):
       break
 else:
     print("try all attempt but this is not a number")
-   
+
+
+
+rollno = int(input("inter your score:" ))
+# for rollno in range():
+if rollno >= 7:
+    print(" this student is fail")
+else:
+    print("this student is pass")
+
+
+## while statement 
+# command = ""
+# while command.lower() != "quit":
+#    command = input(">")
+#    print(command)
+
+
+## practice the if condition
+num = int(input("enter you number:"))
+if num % 2 == 0:
+   print("this is even number")
+else:
+    print("this is not an even number")
+
+    
